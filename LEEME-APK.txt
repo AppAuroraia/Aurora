@@ -1,0 +1,12 @@
+AURA CORE v2.0 — INSTALACIÓN EN MÓVIL Y GENERACIÓN DE APK
+
+1. USO INMEDIATO SIN CLAVES API:
+   - Abre index.html en Chrome (Android) o Safari (iPhone).
+   - Viene preconfigurada con Pollinations IA (OpenAI-compatible), Wikipedia ES y Jina Reader: funciona al instante sin crear cuentas ni activar API Keys.
+
+2. INSTALAR COMO APP NATIVA EN EL CELULAR (WebAPK):
+   - Al abrir index.html desde un enlace HTTPS (por ejemplo, subiendo esta carpeta gratis a Netlify Drop o GitHub Pages), toca el botón "Instalar App" o el menú del navegador -> "Instalar aplicación". Android genera automáticamente un paquete nativo instalado en el cajón de apps.
+
+3. GENERAR ARCHIVO .APK INSTALABLE DIRECTO:
+   - Opción A (PWABuilder): Sube los archivos a GitHub Pages / Netlify, pega la URL en https://www.pwabuilder.com y descarga el paquete Android (.apk) firmado listo para instalar.
+   - Opción B (WebIntoApp): Entra a https://www.webintoapp.com, selecciona "HTML Files", sube este archivo ZIP y descarga tu archivo .apk directamente.
